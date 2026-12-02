@@ -1,7 +1,5 @@
-// Keep transformations separate from the DOM so they can be tested directly.
-export function cleanLines(text) {
-  if (typeof text !== 'string') throw new TypeError('Expected text');
-  const lines = text.split(/\r\n|\r|\n/).map(line => line.trim()).filter(Boolean);
-  const unique = [...new Set(lines)];
-  return { text: unique.join('\n'), count: unique.length, removed: lines.length - unique.length };
+export function matches(record, filters) {
+  const terms = filters.q.trim().toLocaleLowerCase('en-CA').split(/\s+/).filter(Boolean);
+  return ['stage', 'practice', 'year'].every(key => !filters[key] || record[key] === filters[key])
+    && terms.every(term => record.text.includes(term));
 }

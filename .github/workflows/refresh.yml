@@ -1,0 +1,37 @@
+name: Verify the Competition Bureau case index
+on:
+  schedule:
+    - cron: '12 13 * * 2'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: fine-print-source-review
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check the reviewed Competition Bureau index
+        run: python scripts/check_source.py
+      - name: Validate and publish the check timestamp
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m unittest discover -s tests
+          python scripts/build.py
+          git add web/data/status.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Record verified Bureau index check'
+            git push origin HEAD:main
+          fi
+          gh workflow run pages.yml --ref main

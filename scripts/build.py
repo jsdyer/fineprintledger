@@ -8,6 +8,7 @@ import shutil
 import tempfile
 from urllib.parse import urlsplit
 
+from ledger_pages import load_records, fill_index, worked_pages
 from search_metadata import add_search_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -111,6 +112,13 @@ def build(root=ROOT):
         if common and marker not in page:
             raise ValueError("Add the common-use-links marker to the main page")
         page = page.replace(marker, f'<nav aria-label="Common uses">{links}</nav>' if common else "")
+        if tool['id'] == 'fineprintledger':
+            records = load_records(web/'data')
+            status = json.loads((web/'data/status.json').read_text())
+            if len(records) != status['record_count']:
+                raise ValueError('Case count differs from reviewed status')
+            page = fill_index(page,records,status)
+            worked_pages(stage,records)
         index.write_text(render_page(page, tool, "./"), encoding="utf-8")
         for entry in common:
             directory = stage / entry["slug"]

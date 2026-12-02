@@ -1,40 +1,37 @@
-import { cleanLines } from './model.mjs';
-const input = document.querySelector('#input');
-const output = document.querySelector('#output');
-const status = document.querySelector('#status');
-const copy = document.querySelector('#copy');
-function update() {
-  const result = cleanLines(input.value);
-  output.value = result.text;
-  status.textContent = result.count
-    ? `${result.count} unique ${result.count === 1 ? 'line' : 'lines'}. ${result.removed} ${result.removed === 1 ? 'duplicate' : 'duplicates'} removed.`
-    : 'Paste one item per line or restore the example.';
-  copy.disabled = result.count === 0;
+import {matches} from './model.mjs';
+
+const form = document.querySelector('#search');
+const cases = [...document.querySelectorAll('[data-case]')].map(element => ({
+  element, ...element.dataset, text: element.textContent.toLocaleLowerCase('en-CA')
+}));
+const keys = ['q', 'stage', 'practice', 'year'];
+
+function restore() {
+  const params = new URL(location.href).searchParams;
+  for (const key of keys) form.elements[key].value = (params.get(key) || '').slice(0, 160);
+  render(false);
 }
-input.addEventListener('input', update);
-document.querySelector('#sample').addEventListener('click', () => {
-  input.value = input.defaultValue;
-  update();
-});
-document.querySelector('#clear').addEventListener('click', () => {
-  input.value = '';
-  update();
-  input.focus();
-});
-if (navigator.clipboard && window.isSecureContext) {
-  copy.hidden = false;
-  copy.disabled = true;
-  copy.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(output.value);
-      status.textContent = 'Result copied.';
-    } catch {
-      output.focus();
-      output.select();
-      status.textContent = 'Copy was unavailable. The result is selected so you can copy it manually.';
+function render(updateUrl) {
+  const filters = Object.fromEntries(new FormData(form));
+  let count = 0;
+  for (const entry of cases) {
+    entry.element.hidden = !matches(entry, filters);
+    if (!entry.element.hidden) count++;
+  }
+  document.querySelector('#status').textContent = count + (count === 1 ? ' entry' : ' entries') + ' of ' + cases.length;
+  document.querySelector('#empty').hidden = count > 0;
+  if (updateUrl) {
+    const url = new URL(location.href);
+    for (const key of keys) {
+      if (filters[key]) url.searchParams.set(key, filters[key]);
+      else url.searchParams.delete(key);
     }
-  });
+    history.replaceState(null, '', url);
+  }
 }
-if (input.value) update();
-// Namespace future preference storage as coolcode:<tool-id>:<key>.
-// Do not persist pasted text or uploads by default.
+form.addEventListener('submit', event => { event.preventDefault(); render(true); });
+form.addEventListener('input', () => render(true));
+form.addEventListener('reset', () => requestAnimationFrame(() => render(true)));
+window.addEventListener('popstate', restore);
+restore();
+form.hidden = false;

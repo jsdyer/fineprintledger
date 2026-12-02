@@ -1,40 +1,18 @@
 <!doctype html>
-<html lang="en-CA">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
-</head>
-<body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
-      </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
-    <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search Canadian deceptive marketing cases and outcomes · CoolCode</title><meta name="description" content="{{DESCRIPTION}}">
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs"></script>{{VISIT_COUNTER}}</head>
+<body data-tool-id="{{TOOL_ID}}"><a class="skip" href="#main">Skip to case search</a>
+<header><a href="/">CoolCode.ca</a><a href="./cases/">Case guides</a></header>
+<main id="main"><section class="intro"><h1>{{TITLE}}</h1><p class="lede">{{DESCRIPTION}}</p>{{COMMITMENTS}}</section>
+<div class="workbench"><aside><form id="search" hidden><h2>Find a case</h2>
+<label>Company or keyword<input type="search" name="q" maxlength="160" placeholder="Cineplex, fees, service claims…"></label>
+<label>Practice<select name="practice"><option value="">All practices</option><!-- practices --></select></label>
+<label>Recorded stage<select name="stage"><option value="">All stages</option><!-- stages --></select></label>
+<label>Index year<select name="year"><option value="">All years</option><!-- years --></select></label>
+<button type="reset">Clear filters</button></form>
+<nav aria-label="Worked cases"><h2>Case guides</h2><a href="./cases/cineplex-online-booking/">The Cineplex booking fee timeline</a><a href="./cases/ticket-fees/">Three ticket pricing settlements</a></nav></aside>
+<section aria-labelledby="list-heading"><div class="result-head"><h2 id="list-heading">Case records</h2><p id="status" aria-live="polite"><!-- count --> entries</p></div>
+<p id="empty" hidden>No records match these filters. Try a shorter name or clear a filter.</p><div id="cases"><!-- ledger-records --></div></section></div>
+<section class="source" id="sources"><h2>How to read a result</h2><p>The date on each card is the date listed in the Bureau’s index. The stage describes what the linked item records on that date. One company can appear more than once, and a later filing can appear in a court docket before the Bureau revises its index. Search and filters run in this browser.</p><p>Editorial edition reviewed <!-- reviewed -->. <a href="./data/status.json">See the last successful source check</a> · <a href="https://competition-bureau.canada.ca/en/deceptive-marketing-practices/cases-and-outcomes">Open the official case index</a>.</p></section><!-- common-use-links -->
+</main><footer><a href="{{SOURCE_URL}}">Source code and methods</a>{{ISSUE_LINK}}</footer></body></html>
