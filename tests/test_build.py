@@ -23,6 +23,34 @@ class BuildTests(unittest.TestCase):
         tool.update(changes)
         (self.root / "tool.json").write_text(json.dumps(tool))
 
+    def test_every_case_has_a_page_and_source(self):
+        build(self.root)
+        site = self.root / 'dist'
+        rows = json.loads((site / 'data/index.json').read_text())
+        reviews = json.loads((site / 'data/reviews.json').read_text())
+        sitemap = (site / 'sitemap.xml').read_text()
+        directory = (site / 'cases/index.html').read_text()
+        for row in rows:
+            slug = reviews[row['signature']]['slug']
+            page = (site / 'cases' / slug / 'index.html').read_text()
+            self.assertIn(f'cases/{slug}/', sitemap)
+            self.assertIn(f'./{slug}/', directory)
+            self.assertIn(row['links'][0].replace('&','&amp;'), page)
+            self.assertIn('What happened', page)
+
+    def test_reject_duplicate_pages_and_missing_explanations(self):
+        path = self.root / 'web/data/reviews.json'
+        data = json.loads(path.read_text())
+        first,second,*_ = data.values()
+        second['slug'] = first['slug']
+        path.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError,'Duplicate'):
+            build(self.root)
+        first['outcome']=''
+        path.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError,'explanation'):
+            build(self.root)
+
     def test_build_is_scoped_to_web_and_escapes_metadata(self):
         (self.root / "private.txt").write_text("must not publish")
         self.edit(title='<img src=x onerror="bad()">')

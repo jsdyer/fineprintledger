@@ -8,3 +8,8 @@ test('separates similarly named records by date, practice and stage', () => {
   assert.equal(matches(row,{...query,year:'2019'}),false);
   assert.equal(matches(row,{...query,q:'unlisted'}),false);
 });
+test('accepts unaccented names, straight apostrophes and amounts without separators', async () => {
+  const {normalize} = await import('../web/model.mjs');
+  const row = {text:normalize('Éric · Leon’s · $310,000')};
+  assert.ok(matches(row,{q:"Eric Leon's 310000"}));
+});

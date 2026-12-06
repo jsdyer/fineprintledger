@@ -1,7 +1,7 @@
 {
   "id": "fineprintledger",
   "title": "Fine Print Ledger",
-  "description": "Search Competition Bureau deceptive marketing cases by company, issue and reported outcome. Follow the dated documents behind selected cases.",
+  "description": "What did shoppers see, and what happened next? Open a Canadian advertising case to read the claim, the response and where the case stood on the date shown.",
   "category": "disclosures",
   "tags": [
     "Competition Bureau",
@@ -9,7 +9,16 @@
     "drip pricing",
     "Cineplex",
     "deceptive marketing",
-    "Canada"
+    "Canada",
+    "Rogers Infinite",
+    "Old Navy",
+    "Gap",
+    "Keurig",
+    "DoorDash",
+    "Ticketmaster",
+    "refunds",
+    "sale prices",
+    "misleading advertising"
   ],
   "icon": "file-check-2",
   "url": "/fineprintledger/",
@@ -18,7 +27,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Reviewed Competition Bureau case-index entries, with dated regulator releases and Supreme Court docket references for the Cineplex timeline.",
+    "detail": "Competition Bureau case index and announcements, with selected court records and company responses.",
     "cadence": "Weekly index checks"
   }
 }

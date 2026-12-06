@@ -3,7 +3,7 @@
 <title>Search Canadian deceptive marketing cases and outcomes · CoolCode</title><meta name="description" content="{{DESCRIPTION}}">
 <link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs"></script>{{VISIT_COUNTER}}</head>
 <body data-tool-id="{{TOOL_ID}}"><a class="skip" href="#main">Skip to case search</a>
-<header><a href="/">CoolCode.ca</a><a href="./cases/">Case guides</a></header>
+<header><a href="/">CoolCode.ca</a><a href="./cases/">All case pages</a></header>
 <main id="main"><section class="intro"><h1>{{TITLE}}</h1><p class="lede">{{DESCRIPTION}}</p>{{COMMITMENTS}}</section>
 <div class="workbench"><aside><form id="search" hidden><h2>Find a case</h2>
 <label>Company or keyword<input type="search" name="q" maxlength="160" placeholder="Cineplex, fees, service claims…"></label>
@@ -11,8 +11,9 @@
 <label>Recorded stage<select name="stage"><option value="">All stages</option><!-- stages --></select></label>
 <label>Index year<select name="year"><option value="">All years</option><!-- years --></select></label>
 <button type="reset">Clear filters</button></form>
-<nav aria-label="Worked cases"><h2>Case guides</h2><a href="./cases/cineplex-online-booking/">The Cineplex booking fee timeline</a><a href="./cases/ticket-fees/">Three ticket pricing settlements</a></nav></aside>
+<nav aria-label="Worked cases"><h2>Try a case</h2><a href="./cases/rogers-infinite/">Did the $15 million go to Rogers customers?</a><a href="./cases/old-navy-gap/">Was the sale really ending?</a><a href="./cases/keurig-pods/">Could you recycle those coffee pods?</a><a href="./cases/cineplex-online-booking/">The Cineplex booking fee timeline</a><a href="./cases/ticket-fees/">Three ticket pricing settlements</a></nav></aside>
 <section aria-labelledby="list-heading"><div class="result-head"><h2 id="list-heading">Case records</h2><p id="status" aria-live="polite"><!-- count --> entries</p></div>
+<p class="hint">Select any record to read it here. Each case has its own page you can share.</p>
 <p id="empty" hidden>No records match these filters. Try a shorter name or clear a filter.</p><div id="cases"><!-- ledger-records --></div></section></div>
-<section class="source" id="sources"><h2>How to read a result</h2><p>The date on each card is the date listed in the Bureau’s index. The stage describes what the linked item records on that date. One company can appear more than once, and a later filing can appear in a court docket before the Bureau revises its index. Search and filters run in this browser.</p><p>Editorial edition reviewed <!-- reviewed -->. <a href="./data/status.json">See the last successful source check</a> · <a href="https://competition-bureau.canada.ca/en/deceptive-marketing-practices/cases-and-outcomes">Open the official case index</a>.</p></section><!-- common-use-links -->
+<section class="source" id="sources"><h2>How to read a result</h2><p>The date on each card is the date listed in the Bureau’s index. The stage describes what the linked item records on that date. One company can appear more than once, and a later filing can appear in a court docket before the Bureau revises its index. Search includes the explanations and runs in this browser. Sharing a filtered URL includes your search words. Opening an original document takes you to its publisher.</p><p>Editorial edition reviewed <!-- reviewed -->. <a href="./data/status.json">See the last successful index check</a> · <a href="https://competition-bureau.canada.ca/en/deceptive-marketing-practices/cases-and-outcomes">Open the official case index</a>.</p></section><!-- common-use-links -->
 </main><footer><a href="{{SOURCE_URL}}">Source code and methods</a>{{ISSUE_LINK}}</footer></body></html>

@@ -134,7 +134,7 @@ def build(root=ROOT):
             if len(records) != status['record_count']:
                 raise ValueError('Case count differs from reviewed status')
             page = fill_index(page,records,status)
-            worked_pages(stage,records)
+            worked_pages(stage,records,status['reviewed_on'])
         index.write_text(render_page(page, tool, "./"), encoding="utf-8")
         for entry in common:
             directory = stage / entry["slug"]

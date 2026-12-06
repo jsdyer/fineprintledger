@@ -16,10 +16,24 @@ class Handler(SimpleHTTPRequestHandler):
 def check(browser, base):
     page=browser.new_page(viewport={'width':390,'height':844})
     page.goto(base)
+    page.set_viewport_size({'width':320,'height':800})
+    page.locator('input[type=search]').fill('overage')
+    rogers=page.locator('#rogers-infinite')
+    assert page.locator('[data-case]:visible').count()==1
+    rogers.locator('summary').click()
+    assert rogers.get_by_text('What happened',exact=True).is_visible()
+    assert 'refund' in rogers.inner_text()
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    rogers.locator('.more').click()
+    assert page.url.endswith('/cases/rogers-infinite/')
+    assert 'corrective notice' in page.locator('main').inner_text()
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.get_by_text('Find this entry in the search list').click()
+    page.wait_for_selector('#rogers-infinite details[open]')
     page.locator('input[type=search]').fill('Cineplex')
+    page.wait_for_url(lambda url: 'q=Cineplex' in url and '#' not in url)
     assert page.locator('[data-case]:visible').count()==1
     assert 'Cineplex' in page.locator('[data-case]:visible').inner_text()
-    assert 'q=Cineplex' in page.url
     page.reload()
     assert page.locator('input[type=search]').input_value()=='Cineplex'
     page.locator('select[name=stage]').select_option('Agreement')
@@ -35,6 +49,10 @@ def check(browser, base):
     basic=browser.new_page(java_script_enabled=False)
     basic.goto(base)
     assert basic.locator('[data-case]:visible').count()==count
+    basic.locator('#old-navy-gap summary').click()
+    assert 'written answers' in basic.locator('#old-navy-gap').inner_text()
+    basic.locator('#old-navy-gap .more').click()
+    assert basic.url.endswith('/cases/old-navy-gap/')
     basic.close()
 
 

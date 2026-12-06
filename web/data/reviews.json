@@ -3,294 +3,569 @@
     "name": "Old Navy and Gap",
     "stage": "Investigation",
     "practice": "Sale and price claims",
-    "summary": "The Bureau obtained a records order about retail promotions. Its release reported no finding of wrongdoing."
+    "summary": "The Bureau is checking sale prices, countdown timers and stock warnings. At this stage it reported no finding of wrongdoing.",
+    "slug": "old-navy-gap",
+    "question": "Was that sale really about to end?",
+    "issue": "Imagine a jacket with a crossed-out price, a ticking clock and a warning that stock is low. Each makes a different claim. The Bureau is checking the usual selling price, whether deadlines and scarcity messages reflect actual conditions, how stores count interested shoppers and whether comparisons with earlier prices hold up.",
+    "outcome": "On November 18, 2026 the Bureau announced that the Federal Court required Old Navy and Gap to supply records and written answers. The Bureau reported no finding of wrongdoing. The jacket is an illustration. The announcement does not identify a specific item that failed these checks.",
+    "related": [
+      "amazon-list-prices",
+      "dufresne"
+    ]
   },
   "c1b6fe3ecd1fd314708b14eb449435157f605deac6c6a63bbd54cde33831166b": {
     "name": "Rogers Communications Inc.",
     "stage": "Tribunal ruling",
     "practice": "Service claims",
-    "summary": "The Tribunal ordered a $15 million penalty concerning advertising for Infinite wireless plans."
+    "summary": "The Tribunal ordered a $15 million penalty over ads for Infinite wireless plans. The dispute centred on how slowly data moved after a usage threshold.",
+    "slug": "rogers-infinite",
+    "question": "What did “unlimited” mean once the fast data ran out?",
+    "issue": "The dispute turned on speed. A customer could keep using data after reaching a threshold. In its December 2024 application, the Bureau alleged that speeds then fell by more than 99% and that the advertising gave a misleading impression of how much data people could use. Rogers said its plans removed overage charges and defended its advertising.",
+    "outcome": "After hearings in spring 2026, the Tribunal ordered a $15 million penalty, a corrective notice and payment of the Bureau’s legal costs. The Bureau had also asked for customer restitution. Its October 28, 2026 announcement lists no refund award. You cannot divide the penalty among subscribers to estimate a refund.",
+    "sources": [
+      [
+        "Bureau application announcement · December 2024",
+        "https://www.canada.ca/en/competition-bureau/news/2024/12/competition-bureau-sues-rogers-for-allegedly-misleading-claims-about-unlimited-data.html"
+      ],
+      [
+        "Competition Tribunal information note",
+        "https://decisions.ct-tc.gc.ca/ct-tc/cdo/en/item/522047/index.do"
+      ],
+      [
+        "Rogers’ response · October 2026",
+        "https://about.rogers.com/news/rogers-comments-on-competition-tribunal-decision/"
+      ]
+    ],
+    "related": [
+      "comwave-unlimited",
+      "rogers-texts"
+    ]
   },
   "ad727417ab701410381d2a4efe43feb78cae1034746352cfbf2a224b3a6ba2ab": {
     "name": "Passport Online and Passport Express",
     "stage": "Charges laid",
     "practice": "Service claims",
-    "summary": "The Bureau reported criminal charges over online passport services. The entry records allegations."
+    "summary": "The Bureau reported criminal charges over online passport services. The entry records allegations.",
+    "slug": "passport-services",
+    "question": "Who was behind the passport website?",
+    "issue": "The Bureau alleges that the ads and website made people think they were dealing directly with the Canadian government and could get expedited passport service. Two individuals operated the private business under two names.",
+    "outcome": "Prosecutors brought criminal charges in Ontario. The release describes allegations. It gives no verdict on guilt."
   },
   "bff5519f2ae9c373212c857288e5c1ad8779a467cfce6b365b2faa21e4d1c291": {
     "name": "Cineplex",
     "stage": "Appeal decision",
     "practice": "Fees and pricing",
-    "summary": "The Federal Court of Appeal dismissed Cineplex’s appeal about online booking fees. See the separate court timeline below."
+    "summary": "The Federal Court of Appeal dismissed Cineplex’s appeal about online booking fees.",
+    "slug": "cineplex-fee",
+    "question": "Why did the ticket cost more online?",
+    "issue": "The Bureau challenged a $1.50 online booking charge that many customers had to pay above the displayed ticket price. The Tribunal found the advertising misleading and ordered a penalty exceeding $38.9 million plus costs.",
+    "outcome": "The Federal Court of Appeal upheld the ruling on January 21, 2026. The Bureau announced it two days later. The separate timeline follows the request for permission to appeal to the Supreme Court and links to its docket.",
+    "sources": [
+      [
+        "Bureau on the original Tribunal decision",
+        "https://www.canada.ca/en/competition-bureau/news/2024/09/competition-bureau-wins-deceptive-marketing-case-against-cineplex.html"
+      ],
+      [
+        "Supreme Court docket 42267",
+        "https://www.scc-csc.ca/cases-dossiers/search-recherche/42267/"
+      ]
+    ]
   },
   "4fd65bb01e2dee2986c8c9af58a00cdee8bd647de968a1f1cfcd3204d246b405": {
     "name": "DoorDash",
     "stage": "Application filed",
     "practice": "Fees and pricing",
-    "summary": "The Bureau applied to the Tribunal over advertised delivery prices, discounts and fees."
+    "summary": "The Bureau applied to the Tribunal over advertised delivery prices, discounts and fees.",
+    "slug": "doordash",
+    "question": "Can an extra fee shrink an advertised discount?",
+    "issue": "The Bureau alleged that mandatory checkout charges made some advertised prices impossible to get. Depending on the order, those charges could include service, delivery, extended distance or small order fees. They could also eat into an advertised saving.",
+    "outcome": "The Bureau asked the Tribunal to intervene over prices, discounts and fees. This entry records the application. It does not establish that the Tribunal granted the remedies."
   },
   "49a0a149ec52dfb5c2ba1e047f78f83169a83bc89b7273552d9878cb429dc2e3": {
     "name": "Canada’s Wonderland",
     "stage": "Application filed",
     "practice": "Fees and pricing",
-    "summary": "The Bureau filed an application about the advertised prices of park tickets and other online purchases."
+    "summary": "The Bureau filed an application about the advertised prices of park tickets and other online purchases.",
+    "slug": "wonderland",
+    "question": "How much did the park add at checkout?",
+    "issue": "The Bureau described online admission orders with processing fees of $6.99, $8.99 or $9.99 depending on the number of items. Most other online purchases carried a single 99-cent charge. The issue was whether the initial advertised prices included unavoidable costs.",
+    "outcome": "The Bureau asked the Tribunal to stop the advertising and impose a penalty. These amounts describe the challenged checkout process. This application gives no final ruling or current fee schedule."
   },
   "46e760a8aa722952fbc7a47fa0e480301f19663ba224b506c032e4b3687943e1": {
     "name": "Leon’s and The Brick",
     "stage": "Investigation",
     "practice": "Sale and price claims",
-    "summary": "A records order advanced an investigation into urgency and savings claims for furniture."
+    "summary": "A records order advanced an investigation into urgency and savings claims for furniture.",
+    "slug": "furniture-countdowns",
+    "question": "What if a furniture sale keeps coming back?",
+    "issue": "The Bureau is examining sale deadlines, the regular prices used to calculate savings and offers that announce a sale without saying how large the discount is.",
+    "outcome": "The Federal Court required records and written information from both businesses. The order lets the Bureau investigate. The older furniture financing settlement covers a different issue.",
+    "related": [
+      "dufresne",
+      "brick-financing"
+    ]
   },
   "d92fdba73288f9a8e48c7eb79d0ffa34ff923ce7c04911c803ba557100897baf": {
     "name": "Amazon",
     "stage": "Investigation",
     "practice": "Reviews and ratings",
-    "summary": "The Bureau obtained a second records order concerning reviews and ratings on Amazon."
+    "summary": "The Bureau obtained a second records order concerning reviews and ratings on Amazon.",
+    "slug": "amazon-reviews",
+    "question": "Could ratings change which products you see first?",
+    "issue": "The Bureau is looking at representations that depend on reviews and ratings. Those signals can affect how products rank and where they appear on Amazon’s website and app.",
+    "outcome": "The Federal Court ordered more records and written answers. This was a second information order. It does not establish that a particular review was fake.",
+    "related": [
+      "bell-app-reviews",
+      "amazon-list-prices"
+    ]
   },
   "5b46c1cd1ae90960fa49fcfb27bd1e8e2dc1df581b3b5b452ee3ef44678525f4": {
     "name": "Sirius",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "A settlement covering subscription price advertising outside Quebec included a $3.3 million penalty."
+    "summary": "A settlement covering subscription price advertising outside Quebec included a $3.3 million penalty.",
+    "slug": "siriusxm",
+    "question": "Why was the monthly radio bill higher?",
+    "issue": "The Bureau found that subscribers outside Quebec had to pay an extra royalty and administration charge. It raised advertised monthly prices by 10% to 20%. For example, that range adds $1 to $2 to a $10 plan.",
+    "outcome": "SiriusXM Canada agreed to a $3.3 million penalty, $30,000 in investigation costs and changes so customers could obtain the advertised price."
   },
   "c134046eb6e21dac90ec8d20fcb7bc0eb832938c1313780c3cfb6cbf75c1d0dc": {
     "name": "Amp Me",
     "stage": "Agreement",
     "practice": "Reviews and ratings",
-    "summary": "The agreement addressed claims about a free app and the purchase of positive reviews."
+    "summary": "The agreement addressed claims about a free app and the purchase of positive reviews.",
+    "slug": "amp-me",
+    "question": "Why did a $1.5 million penalty involve a $310,000 payment?",
+    "issue": "The Bureau said some advertising outside Quebec presented a limited trial as free access. It also alleged that the music app bought favourable third-party reviews between 2019 and 2022.",
+    "outcome": "The agreement set a $1.5 million penalty. Given the company’s finances, the Bureau accepted $310,000 toward that amount and conditionally suspended the balance. Investigation costs added $40,000. Adding both penalty figures would double count."
   },
   "1970229a59a4185cac6bef9664082318219f472a34be06be6c15910b4454e68e": {
     "name": "TicketNetwork",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "The ticket reseller agreed to pay $825,000 over its pricing and other representations."
+    "summary": "The ticket reseller agreed to pay $825,000 over its pricing and other representations.",
+    "slug": "ticketnetwork",
+    "question": "Was the ticket seller actually the venue?",
+    "issue": "The Bureau said search ads and web addresses could make a reseller look like the venue, team or artist. It also flagged unclear US dollar pricing for Canadian events and mandatory fees that added more than 38% on average.",
+    "outcome": "TicketNetwork agreed to pay an $825,000 penalty and stop the practices at issue. The percentage describes the Bureau’s historical findings. It cannot predict fees on a new ticket."
   },
   "fee298abddacd6f344b0953dda1c14d88547198c6978d99dd769dcab5cadeb9a": {
     "name": "The Dufresne Group Inc.",
     "stage": "Agreement",
     "practice": "Sale and price claims",
-    "summary": "The furniture retailer agreed to a penalty and investigation costs over advertised savings and urgency claims."
+    "summary": "The furniture retailer agreed to a penalty and investigation costs over advertised savings and urgency claims.",
+    "slug": "dufresne",
+    "question": "Did the furniture deal really expire?",
+    "issue": "The Bureau challenged savings based on inflated regular prices and deadlines that suggested a deal would disappear when it remained available. The case involved Dufresne stores and certain Ashley HomeStores.",
+    "outcome": "The group agreed to a $3.25 million penalty, $100,000 toward investigation costs and an internal program to check future marketing."
   },
   "660ab875c8340f4f6436462cd72d9c6ccf183f4c0bef16dc2ece07d1f9ad74be": {
     "name": "Terry Croteau",
     "stage": "Sentence",
     "practice": "Telemarketing",
-    "summary": "The Bureau reported a prison sentence and restitution for directory-listing telemarketing."
+    "summary": "The Bureau reported a prison sentence and restitution for directory-listing telemarketing.",
+    "slug": "directory-croteau",
+    "question": "What did businesses think the caller was selling?",
+    "issue": "The case concerned calls selling online directory listings. Misrepresentations included who was calling, why they called and what the listing would cost.",
+    "outcome": "Following a guilty plea, the court imposed 30 months in prison and ordered $1.28 million in restitution. Restitution directs money toward victims. The order alone cannot tell us how much they collected."
   },
   "5d8809165b7b12c3c2cbb298358c6e02534f7e0f0171ece2d9e16a3d2ecba25d": {
     "name": "NuvoCare Health Sciences Inc.",
     "stage": "Agreement",
     "practice": "Performance claims",
-    "summary": "The agreement addressed weight-loss claims for dietary supplements."
+    "summary": "The agreement addressed weight-loss claims for dietary supplements.",
+    "slug": "nuvocare",
+    "question": "What evidence backed the weight loss ads?",
+    "issue": "The Bureau concluded that the supplement advertising gave people the impression that the products had proven weight loss benefits. The Bureau questioned whether the evidence supported those promises.",
+    "outcome": "NuvoCare and its founder agreed to change or remove the weight loss claims, pay a total of $100,000 in penalties and maintain a compliance program."
   },
   "d9c0edbbd9986f2cbe4bb7414b49b5bfe448d9fcf733b989f4f2d21b0cfdf810": {
     "name": "Keurig Canada",
     "stage": "Agreement",
     "practice": "Environmental or origin claims",
-    "summary": "The settlement concerned whether single-use coffee pods could be recycled as advertised."
+    "summary": "The settlement concerned whether single-use coffee pods could be recycled as advertised.",
+    "slug": "keurig-pods",
+    "question": "Could you actually put a coffee pod in the blue bin?",
+    "issue": "The answer depended on the municipality. At the time, the Bureau found that municipal programs outside BC and Quebec did not widely accept K-Cup pods. In some places that did accept them, the preparation instructions left out steps.",
+    "outcome": "Keurig Canada agreed to change claims and packaging, pay a $3 million penalty and $500,000 in costs, and donate $800,000 to charity. Local recycling rules can change. Check your municipality for today’s instructions.",
+    "related": [
+      "moose-knuckles"
+    ]
   },
   "b475211fb99dcc9c6c82b69b1c4be5743964102444de18c62a9d2b58faf36847": {
     "name": "Canada Tax Reviews",
     "stage": "Investigation",
     "practice": "Service claims",
-    "summary": "A production order required records about marketing related to government benefit programs."
+    "summary": "A production order required records about marketing related to government benefit programs.",
+    "slug": "tax-benefits",
+    "question": "Who was advertising help with pandemic benefits?",
+    "issue": "The Bureau examined how Canada Tax Reviews promoted its services to people seeking government pandemic benefits. The inquiry concerned the marketing of help with applications.",
+    "outcome": "On July 2, 2021 the Federal Court required the company to supply records and information. The Bureau reported no conclusion of wrongdoing at that point."
   },
   "97edc2951b081c8de71d46fddff9b9a55b138bfd9ab63d9c3f00b6e1f249c60b": {
     "name": "FlightHub",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "The Bureau announced a settlement over fees, pricing and reviews in flight booking."
+    "summary": "The Bureau announced a settlement over fees, pricing and reviews in flight booking.",
+    "slug": "flighthub",
+    "question": "Why did the flight price change?",
+    "issue": "The Bureau said FlightHub and JustFly customers encountered hidden charges and misleading information about prices and services. It also raised concerns about favourable reviews posted by the operator.",
+    "outcome": "The company agreed to a $5 million penalty. Two directors separately agreed to $400,000 each. Together those penalties amount to $5.8 million."
   },
   "168096767d5331352d1863168c18c563f0ab61ae123ff8764f558292ac666c82": {
     "name": "Revive You Media (1806369 Alberta Limited)",
     "stage": "Sentence",
     "practice": "Subscription and billing",
-    "summary": "The company pleaded guilty over trial offers that enrolled consumers in paid subscriptions."
+    "summary": "The company pleaded guilty over trial offers that enrolled consumers in paid subscriptions.",
+    "slug": "revive-trials",
+    "question": "How did a trial turn into a monthly bill?",
+    "issue": "Advertising for health supplements suggested customers only had to cover a small shipping charge. The Bureau found that accepting the offer enrolled people in recurring paid subscriptions.",
+    "outcome": "The company pleaded guilty. The court imposed a $15 million fine and barred the company from promoting deceptive trials, directly or indirectly, for ten years."
   },
   "7a6bc3f6a7954c4be4886cf0ce37d039d5d3a1f760ab0b163759f166dc92c5f2": {
     "name": "True Sport",
     "stage": "Agreement",
     "practice": "Performance claims",
-    "summary": "The equipment supplier agreed to stop the performance claims at issue."
+    "summary": "The equipment supplier agreed to stop the performance claims at issue.",
+    "slug": "true-helmet",
+    "question": "What could the hockey helmet tests establish?",
+    "issue": "The Bureau questioned the testing behind claims about concussion risk for the TRUE Dynamic 9 Pro hockey helmet. A claim about injury risk calls for evidence that addresses that specific promise.",
+    "outcome": "The supplier agreed to stop the challenged claims and donate $100,000 in equipment for youth sports. This record provides no comparative safety rating for helmets."
   },
   "792a6d0a6ae8323a20fb8a638c766881a355efeff4f7b11e8f9e357d8c5eb6ba": {
     "name": "Facebook",
     "stage": "Agreement",
     "practice": "Privacy claims",
-    "summary": "The agreement concerned representations about the sharing of personal information on Facebook and Messenger."
+    "summary": "The agreement concerned representations about the sharing of personal information on Facebook and Messenger.",
+    "slug": "facebook-privacy",
+    "question": "Who else could access data behind Facebook’s privacy settings?",
+    "issue": "The Bureau examined practices from August 2012 to June 2018. It concluded that Facebook gave people more confidence in their audience controls than its sharing with some outside app developers justified.",
+    "outcome": "Facebook agreed to a $9 million penalty, $500,000 toward investigation costs and restrictions on misleading statements about who could access information on Facebook and Messenger."
   },
   "2f65bcaa9ee4dc5eb6fc7dc34cf1c587764c9058629b63fe5dde331c29eae20e": {
     "name": "StubHub",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "The settlement over mandatory ticket fees included a $1.3 million penalty."
+    "summary": "The settlement over mandatory ticket fees included a $1.3 million penalty.",
+    "slug": "stubhub",
+    "question": "Why did switching on a filter change the price?",
+    "issue": "The Bureau found that buyers generally saw mandatory fees later in checkout unless they enabled an optional filter to display the total earlier. That made the default price a poor guide to the cost.",
+    "outcome": "StubHub agreed to a $1.3 million penalty and to include mandatory fees in displayed ticket prices for Canadian events."
   },
   "4b82eb67cf1353eab83b15216c054a394bf41a6d5c26fefa990601ba40e27d2e": {
     "name": "Ticketmaster",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "The settlement addressed ticket fees added as buyers progressed through checkout."
+    "summary": "The settlement addressed ticket fees added as buyers progressed through checkout.",
+    "slug": "ticketmaster",
+    "question": "Does showing the fees before payment settle the issue?",
+    "issue": "The Bureau said the first price still mattered even when customers saw the full total before paying. Mandatory fees often added more than 20% and sometimes more than 65% to the advertised price.",
+    "outcome": "The companies agreed to a $4 million penalty, $500,000 toward investigation costs and a compliance program. The amounts describe this settlement across the companies."
   },
   "d392a52300de867083bf3df1073d3c7a5ac68da310693c6b74e3e28780ede23f": {
     "name": "Hudson’s Bay",
     "stage": "Agreement",
     "practice": "Sale and price claims",
-    "summary": "The retailer settled concerns about regular and clearance prices advertised for sleep sets."
+    "summary": "The retailer settled concerns about regular and clearance prices advertised for sleep sets.",
+    "slug": "bay-mattresses",
+    "question": "How much of a bargain was a mattress on clearance?",
+    "issue": "The Bureau challenged the regular prices Hudson’s Bay used to advertise savings on sleep sets. It also questioned the impression shoppers got from clearance promotions.",
+    "outcome": "The retailer agreed to pay a $4 million penalty and $500,000 toward the Bureau’s costs, and to bring sleep set advertising into compliance."
   },
   "359e3b70a5039b65473f3cc87a06a8da4d555e5414332afc73ce1457076b10d1": {
     "name": "Bell",
     "stage": "Investigation discontinued",
     "practice": "Service claims",
-    "summary": "The Bureau closed its investigation into marketing of residential services."
+    "summary": "The Bureau closed its investigation into marketing of residential services.",
+    "slug": "bell-residential",
+    "question": "What happened after the Bureau investigated Bell bundles?",
+    "issue": "The announcement describes an investigation into promotions for home phone, television and internet, whether sold separately or bundled. A court order helped the Bureau gather information.",
+    "outcome": "The Bureau’s index later records that it discontinued the investigation. This explains why the linked announcement still describes an active inquiry while the index shows a closed one."
   },
   "ce961f6d27b4fded90f4718c3ff60e58a4177ab671953db21cfd04258d9efe92": {
     "name": "Discount Car & Truck Rentals Ltd.",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "The car-rental company settled concerns about advertised prices."
+    "summary": "The car-rental company settled concerns about advertised prices.",
+    "slug": "discount-rentals",
+    "question": "Was the rental discount applied to the whole bill?",
+    "issue": "The Bureau found that mandatory fees raised the final rental price. The advertised percentage discount left those fees payable in full. The Bureau also said some company charges looked like government taxes.",
+    "outcome": "Discount agreed to a $700,000 penalty and a review of how it advertised prices and discounts."
   },
   "bd6d479493fe5a48be4aebcbece0081717914367e78fbb368d2fc772548f901e": {
     "name": "Randolph Misiurak, Global Electronic Solutions and Federal Emergency Medical Supply",
     "stage": "Sentence",
     "practice": "Telemarketing",
-    "summary": "The source records an individual sentence arising from a telemarketing scheme."
+    "summary": "The source records an individual sentence arising from a telemarketing scheme.",
+    "slug": "supplies-misiurak",
+    "question": "What were callers selling to businesses?",
+    "issue": "The telemarketing operation promoted office supplies and medical kits to businesses in Canada and the United States. Several individuals faced proceedings over the same operation.",
+    "outcome": "The court sentenced Randolph Misiurak to two years less a day in jail and three years of probation. The separate Kolthoff entry describes a different person’s sentence.",
+    "related": [
+      "supplies-kolthoff"
+    ]
   },
   "bcc2289e79d3657b23d284f47c6b4d1f989546aace9a6bb98d71cf067b2ba27b": {
     "name": "Enterprise Rent-a-Car Canada",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "The rental company agreed to a penalty and changes to its advertising practices."
+    "summary": "The rental company agreed to a penalty and changes to its advertising practices.",
+    "slug": "enterprise-rentals",
+    "question": "How far could the rental price move?",
+    "issue": "The Bureau found that unavoidable charges raised Enterprise’s advertised rental prices, in some cases by as much as 48%. A $100 advertised rental with that increase would become $148.",
+    "outcome": "Enterprise agreed to pay a $1 million penalty and review its advertising practices. The $100 example illustrates the percentage."
   },
   "3d5d2631e5ca5bb91b4c58ce91dac2e7f5af09caf3e9b0366b5e65c6a8b2a86a": {
     "name": "The Brick",
     "stage": "Agreement",
     "practice": "Financing claims",
-    "summary": "The Brick agreed to a furniture donation in the settlement over financing promotions."
+    "summary": "The Brick agreed to donate furnishings in a settlement over financing promotions.",
+    "slug": "brick-financing",
+    "question": "What did The Brick promise over financing ads?",
+    "issue": "The Bureau questioned how furniture financing promotions explained fees. A prominent payment offer can leave shoppers looking through the small print to work out the cost.",
+    "outcome": "The Brick agreed to donate $750,000 in furnishings over two years and follow guidance on disclosing fees. Leon’s made a separate donation commitment under the same settlement.",
+    "related": [
+      "leons-financing",
+      "furniture-countdowns"
+    ]
   },
   "93d6fc12d5c1d47187ecd7e2430696236c70f35d30c4329c11dde432ec52efc3": {
     "name": "Leon’s",
     "stage": "Agreement",
     "practice": "Financing claims",
-    "summary": "Leon’s agreed to a furniture donation in the settlement over financing promotions."
+    "summary": "Leon’s agreed to donate furnishings in a settlement over financing promotions.",
+    "slug": "leons-financing",
+    "question": "Why does the furniture donation appear twice?",
+    "issue": "The Bureau challenged financing promotions and the visibility of fees at Leon’s and The Brick. The index gives each retailer its own entry and links both entries to the same settlement.",
+    "outcome": "Leon’s agreed to donate $750,000 in furnishings over two years and follow guidance on fees. The Brick committed the same amount, bringing the combined promised donations to $1.5 million.",
+    "related": [
+      "brick-financing",
+      "furniture-countdowns"
+    ]
   },
   "74a3db0f6b357dad9633c8b19b9df172bd65afb635f83e500678620170209b08": {
     "name": "Volkswagen, Audi and Porsche",
     "stage": "Agreement",
     "practice": "Environmental or origin claims",
-    "summary": "This agreement concerns emissions marketing for vehicles with 3.0-litre diesel engines."
+    "summary": "This agreement concerns emissions marketing for vehicles with 3.0-litre diesel engines.",
+    "slug": "diesel-three",
+    "question": "Which diesel vehicles did this settlement cover?",
+    "issue": "This proceeding concerned environmental advertising for certain Volkswagen, Audi and Porsche vehicles with 3.0-litre diesel engines. The Bureau found that software altered how the vehicles operated during emissions tests. A separate proposed class settlement covered buyers and lessees.",
+    "outcome": "The companies agreed to a $2.5 million penalty. Separate compensation arrangements concern individual customers. The earlier 2.0-litre case has its own entry.",
+    "related": [
+      "diesel-two"
+    ]
   },
   "187d1496ff07890514894f2f52c29c8fed2a1275f1563cfadd4220c71d71fb59": {
     "name": "Thane Canada Inc.",
     "stage": "Agreement",
     "practice": "Performance claims",
-    "summary": "The agreement restricted marketing of electronic muscle stimulation devices."
+    "summary": "The agreement restricted marketing of electronic muscle stimulation devices.",
+    "slug": "thane-fitness",
+    "question": "Could an electrical muscle device deliver the advertised weight loss?",
+    "issue": "The Bureau said a predecessor company’s promotions gave people the impression they could lose weight and change their body shape by using the devices. It questioned the testing behind those claims.",
+    "outcome": "Thane paid a $350,000 penalty and agreed to a ten-year restriction on marketing electrical muscle stimulation devices."
   },
   "961371bf244eb073041abec252eeff465c14babb0f9cb704d9ff582fe85c6587": {
     "name": "John Dragan, JD Marvel, and CDN Mail Order",
     "stage": "Sentence",
     "practice": "Performance claims",
-    "summary": "The Bureau reported a sentence and a sales restriction in a television antenna case."
+    "summary": "The Bureau reported a sentence and a sales restriction in a television antenna case.",
+    "slug": "clear-vue",
+    "question": "Could this mail-order antenna replace cable TV?",
+    "issue": "Ads suggested the Clear Vue device worked like a much larger antenna and could replace cable. The court also considered claims about delivery times. It found John Dragan guilty on four charges and acquitted him on nine.",
+    "outcome": "The linked release predates sentencing. The Bureau’s index records 18 months in prison and a five-year restriction on sales where buyers cannot see the goods beforehand."
   },
   "9a6c9b20109d480a4bdf068b10d1a543a1e0519c5de1c20e49d7d2d242e55049": {
     "name": "Thompson Hill Publishing, Marc Lefebvre, Karl Garon",
     "stage": "Sentence",
     "practice": "Telemarketing",
-    "summary": "The case resulted in a fine and telemarketing restrictions over directory listings."
+    "summary": "The case resulted in a fine and telemarketing restrictions over directory listings.",
+    "slug": "thompson-hill",
+    "question": "Who pleaded guilty in the directory case?",
+    "issue": "The Bureau said callers selling new directory listings led businesses to think they were renewing an existing listing. The company and two managers appear together in the index, but the outcomes differ.",
+    "outcome": "Thompson Hill Publishing pleaded guilty and faced $180,000 in fines. The Crown stayed the charges against the two named managers. A five-year telemarketing restriction covered them and the company."
   },
   "70aefd393770f0536faf1f0f1a70d0afc58aa5e19e7ff8a00ad6a3bacfe1152c": {
     "name": "Hertz and Dollar Thrifty",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "The car-rental settlement addressed the relationship between advertised prices and checkout costs."
+    "summary": "The car-rental settlement addressed the relationship between advertised prices and checkout costs.",
+    "slug": "hertz-rentals",
+    "question": "Did all the mandatory charges come from government?",
+    "issue": "The Bureau said some fee descriptions could make company charges look like government levies. It also found that advertised discounts excluded part of the bill and mandatory charges could add as much as 57%.",
+    "outcome": "Hertz and Dollar Thrifty agreed to a combined $1.25 million penalty and a review of their advertising."
   },
   "8a454bb5c43cb9213fef2cfbaf5257b5d3e02d9bdcb285e988270d6fe3c53c3f": {
     "name": "Mega Byte Information, Georges Haligua",
     "stage": "Sentence",
     "practice": "Telemarketing",
-    "summary": "The company pleaded guilty and its president received a telemarketing prohibition."
+    "summary": "The company pleaded guilty and its president received a telemarketing prohibition.",
+    "slug": "mega-byte",
+    "question": "Who faced the directory fine and who faced a ban?",
+    "issue": "The case concerned telephone sales of online directory subscriptions to businesses in Canada, the United States and Europe. The company pleaded guilty.",
+    "outcome": "Mega Byte Information faced a $450,000 fine. The company president faced a ten-year telemarketing prohibition. The index lists other participants separately."
   },
   "5afc47992f63576fd1f1e91d3dcde5d7248d75294b94102523d22c80145e8ce1": {
     "name": "Amazon",
     "stage": "Agreement",
     "practice": "Sale and price claims",
-    "summary": "Amazon agreed to change its pricing practices in a settlement over comparative prices."
+    "summary": "Amazon agreed to change its pricing practices in a settlement over comparative prices.",
+    "slug": "amazon-list-prices",
+    "question": "Where did Amazon get the crossed-out list price?",
+    "issue": "The Bureau said Amazon used supplier list prices without checking their accuracy. A comparison with a high list price could suggest a larger saving than a comparison with prevailing prices.",
+    "outcome": "Amazon agreed to change its pricing practices, pay a $1 million penalty and contribute $100,000 toward the investigation. The later Amazon ratings inquiry concerns a different practice."
   },
   "1ca7e90168400b304329138f9ac915eb4929e54589348773fedd65ff6d8170d9": {
     "name": "Volkswagen Canada and Audi Canada",
     "stage": "Agreement",
     "practice": "Environmental or origin claims",
-    "summary": "This entry covers the agreement concerning 2.0-litre diesel vehicles."
+    "summary": "This entry covers the agreement concerning 2.0-litre diesel vehicles.",
+    "slug": "diesel-two",
+    "question": "Why are there two very different dollar amounts for diesel cars?",
+    "issue": "The Bureau challenged environmental claims for certain Volkswagen and Audi 2.0-litre diesel vehicles. Its announcement also describes a proposed class settlement worth up to $2.1 billion for consumers, subject to court approval at that stage.",
+    "outcome": "Volkswagen and Audi agreed to a separate $15 million penalty. The potential consumer amount was a ceiling. This announcement cannot establish final payments.",
+    "related": [
+      "diesel-three"
+    ]
   },
   "f4a6feadb98c731426ed83cd575c14913edc86a52bcf0ebacefe76ff2d25b031": {
     "name": "Moose Knuckles",
     "stage": "Agreement",
     "practice": "Environmental or origin claims",
-    "summary": "The settlement concerned country-of-origin claims for outerwear."
+    "summary": "The settlement concerned country-of-origin claims for outerwear.",
+    "slug": "moose-knuckles",
+    "question": "What did “Made in Canada” mean for these parkas?",
+    "issue": "The Bureau questioned the impression created by the origin labels on certain parkas. The settlement addressed how the brand would describe the combination of domestic and imported components.",
+    "outcome": "Moose Knuckles agreed to clarify the labels, publish a correction, add operations at Canadian factories and donate $750,000 to Canadian charities over five years."
   },
   "09a1250ec1a2f70cd9df043a4b49f0520cb615893b4a042bb1fcef7133b1a352": {
     "name": "Jacqueline Kolthoff, Global Electronic Solutions, and Federal Emergency Medical Supply",
     "stage": "Sentence",
     "practice": "Telemarketing",
-    "summary": "The Bureau reported a sentence and telemarketing prohibition arising from sales of office and medical supplies."
+    "summary": "The Bureau reported a sentence and telemarketing prohibition arising from sales of office and medical supplies.",
+    "slug": "supplies-kolthoff",
+    "question": "Why do the same supply companies appear in two sentencing records?",
+    "issue": "One telemarketing operation sold office and medical supplies to businesses. This entry concerns Jacqueline Kolthoff. The Misiurak entry describes another person in the operation.",
+    "outcome": "The Bureau reports a 16-month sentence, split between eight months of house arrest and eight months under curfew, plus a ten-year telemarketing prohibition.",
+    "related": [
+      "supplies-misiurak"
+    ]
   },
   "4e4faaaad7698a56a4efa304a2e7159dd9a50e5b21fd161b6e0a74d7bbcf52e4": {
     "name": "Comwave Networks",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "The settlement addressed pricing and service claims for home phone and internet connections."
+    "summary": "The settlement addressed pricing and service claims for home phone and internet connections.",
+    "slug": "comwave-unlimited",
+    "question": "Can a plan have both an unlimited label and a monthly cap?",
+    "issue": "The Bureau found monthly limits on internet and home phone services promoted as unlimited. It also said mandatory charges made the advertised prices unattainable. Small print and information available by phone did not resolve those concerns.",
+    "outcome": "Comwave agreed to revise its advertising, pay a $300,000 penalty and contribute $60,000 toward the investigation.",
+    "related": [
+      "rogers-infinite"
+    ]
   },
   "f55a686d8aea35d6514d02c81ed089d05cbae033beb1f9912c1f759acbc79967": {
     "name": "Avis/Budget",
     "stage": "Agreement",
     "practice": "Fees and pricing",
-    "summary": "The car-rental settlement included an administrative monetary penalty and investigation costs."
+    "summary": "The car-rental settlement included an administrative monetary penalty and investigation costs.",
+    "slug": "avis-budget",
+    "question": "Why did the rental bill include charges that looked like taxes?",
+    "issue": "The Bureau found mandatory fees that appeared later in the reservation process. It also questioned descriptions that could make charges look like government requirements.",
+    "outcome": "Avis and Budget agreed to clearer fee descriptions and attainable advertised prices. The agreement included a $3 million penalty and $250,000 toward investigation costs."
   },
   "979ce2928a56de89ea6893594824f68ec53afc6769239fc06e940dd9bdb084bd": {
     "name": "Canadian Wireless Telecommunications Association (CWTA)",
     "stage": "Agreement",
     "practice": "Subscription and billing",
-    "summary": "The settlement concerned third-party advertising and billing for premium text messages."
+    "summary": "The settlement concerned third-party advertising and billing for premium text messages.",
+    "slug": "cwta-texts",
+    "question": "Why was a wireless industry association in a phone billing case?",
+    "issue": "The Bureau challenged third-party promotions and charges for premium text messages that customers allegedly had not authorized. Separate records cover the carriers involved.",
+    "outcome": "The association agreed to a consumer awareness campaign, a public notice and internal compliance measures. The carrier entries explain the historical rebate arrangements."
   },
   "ef095d69614bbdff3d4b0cc7c2cfb544a2153bafe1f52ac8b18a1c661b67708d": {
     "name": "Bell Mobility",
     "stage": "Agreement",
     "practice": "Subscription and billing",
-    "summary": "Bell Mobility agreed to customer rebates or credits relating to premium text services."
+    "summary": "Bell Mobility agreed to customer rebates or credits relating to premium text services.",
+    "slug": "bell-texts",
+    "question": "What did Bell agree to offer over premium text messages?",
+    "issue": "The Bureau raised concerns about third-party promotions and charges on wireless bills that customers allegedly had not approved. The settlement included current and former customers at the time.",
+    "outcome": "Bell Mobility agreed to offer up to $11.82 million in rebates or credits, notify affected customers and donate an estimated $800,000 toward digital media research and awareness. This is a historical offer."
   },
   "6841e2a00050d04cb94a7918c6f36bf7d7cda8e24cdc41b1cb4a61dd2716de05": {
     "name": "Telus",
     "stage": "Agreement",
     "practice": "Subscription and billing",
-    "summary": "Telus agreed to offer rebates relating to charges for premium text services."
+    "summary": "Telus agreed to offer rebates relating to charges for premium text services.",
+    "slug": "telus-texts",
+    "question": "How large was the TELUS premium text rebate agreement?",
+    "issue": "The Bureau questioned third-party promotions in apps, pop-ups and social media that led to premium messaging charges. The agreement covered certain charges between January 1, 2011 and August 16, 2013, including eligible Koodo customers.",
+    "outcome": "TELUS agreed to offer up to $7.34 million in rebates and to donate $250,000 to named institutions. The maximum offer does not establish how much people collected."
   },
   "22e395dce4bcc073535e346ad3a124da570d436e3dc5b743e795e232c396169a": {
     "name": "Reebok-CCM",
     "stage": "Agreement",
     "practice": "Performance claims",
-    "summary": "The agreement required changes to performance claims for sports equipment."
+    "summary": "The agreement required changes to performance claims for sports equipment.",
+    "slug": "ccm-helmet",
+    "question": "Did the tests support the impression in the helmet ads?",
+    "issue": "The Bureau concluded that the words and images used for the CCM Resistance hockey helmet suggested protection against injuries including concussions. It questioned whether the tests supported that impression.",
+    "outcome": "Reebok-CCM agreed to remove or change the claims, donate $475,000 to charity and pay $30,000 toward the investigation. This record gives no comparative helmet safety rating."
   },
   "067bf0e292fcbe75d2145ce7aa4f04e816c1c447cbca2cc422c156cedb9adde5": {
     "name": "Bell",
     "stage": "Agreement",
     "practice": "Reviews and ratings",
-    "summary": "The settlement concerned reviews by employees that appeared to come from independent consumers."
+    "summary": "The settlement concerned reviews by employees that appeared to come from independent consumers.",
+    "slug": "bell-app-reviews",
+    "question": "Who wrote the favourable app reviews?",
+    "issue": "The Bureau reported that some Bell employees were encouraged to review MyBell Mobile and Virgin My Account without disclosing their employment. Readers could mistake these posts for independent opinions. The Bureau said Bell moved quickly to remove the posts when it learned of them.",
+    "outcome": "Bell agreed to a $1.25 million penalty and stronger internal controls, including restrictions on employees and contractors reviewing its apps.",
+    "related": [
+      "amp-me"
+    ]
   },
   "0e3c7287358f119be04013f5fa54b5f31729e79e206a5eb498b9a265cb44a63c": {
     "name": "Amalia DiFalco, Éric Chenail, Carl Rubat-Du-Mérac",
     "stage": "Sentence",
     "practice": "Telemarketing",
-    "summary": "The Bureau reported guilty pleas and sentences relating to directory subscriptions."
+    "summary": "The Bureau reported guilty pleas and sentences relating to directory subscriptions.",
+    "slug": "directory-pleas",
+    "question": "Are the sentences in this directory case per person?",
+    "issue": "Three people pleaded guilty in connection with an operation selling directory listings, office supplies and first aid kits. The Bureau reports several consequences as totals across those people.",
+    "outcome": "Taken together, the outcomes included $60,000 in fines, 21 months of conditional sentences, 470 hours of community service and a $5,000 charitable donation. Assigning each total to every person would triple the figures.",
+    "related": [
+      "mega-byte"
+    ]
   },
   "bc194b2481994387d770ec3d9c7d7a068aba9f136ff6b56d0fb052df2f5f7940": {
     "name": "Michaels",
     "stage": "Agreement",
     "practice": "Sale and price claims",
-    "summary": "The settlement concerned advertised prices for frames and custom framing."
+    "summary": "The settlement concerned advertised prices for frames and custom framing.",
+    "slug": "michaels-frames",
+    "question": "What made the regular price of a picture frame matter?",
+    "issue": "A large discount depends on a credible starting price. The Bureau questioned whether Michaels had genuinely offered frames at the reference prices before promoting savings on frames and custom framing.",
+    "outcome": "Michaels agreed to a $3.5 million penalty and a compliance program. Compare the similar question about list prices in the Amazon agreement.",
+    "related": [
+      "amazon-list-prices"
+    ]
   },
   "18d7d747cba41793de96ffc39a2461023321c56ef0664c840e5d311735304a77": {
     "name": "Rogers",
     "stage": "Agreement",
     "practice": "Subscription and billing",
-    "summary": "The settlement provided refunds and addressed billing authorization for premium texts."
+    "summary": "The settlement provided refunds and addressed billing authorization for premium texts.",
+    "slug": "rogers-texts",
+    "question": "Which Rogers customers did the text message refunds cover?",
+    "issue": "The historical agreement covered certain premium messaging charges on Rogers and Fido bills between January 1, 2011 and August 31, 2013. The Bureau questioned how third parties promoted the services and obtained approval for charges.",
+    "outcome": "Rogers agreed to $5.42 million in refunds and to require approval before billing for premium texts. This older refund agreement is separate from the Infinite data plan penalty.",
+    "related": [
+      "rogers-infinite",
+      "bell-texts"
+    ]
   }
 }

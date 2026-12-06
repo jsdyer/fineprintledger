@@ -2,3 +2,36 @@
 *{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.55 "Source Sans 3",system-ui,sans-serif}a{color:var(--accent);text-underline-offset:.17em}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b84918;outline-offset:2px}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;background:white;padding:.6rem}
 header,footer{display:flex;justify-content:space-between;gap:1rem;padding:1rem max(5vw,calc((100vw - 68rem)/2));border-bottom:1px solid var(--line)}header a:first-child{font-weight:750}main{max-width:68rem;margin:auto;padding:2.3rem 1.4rem}h1,h2,h3{line-height:1.14;text-wrap:balance}h1,h2,h3{font-family:"Source Serif 4",Georgia,serif}h1{font-size:clamp(2.65rem,6vw,4.7rem);letter-spacing:-.045em;margin:.15em 0}h2{font-size:1.5rem}h3{font-size:1.38rem;margin:.4rem 0}.lede{font-size:1.16rem;max-width:45rem;color:var(--muted);margin:.65rem 0}small,.details,.case-meta{color:var(--muted)}.intro{padding-bottom:1rem;border-bottom:2px solid var(--ink)}.workbench{display:grid;grid-template-columns:minmax(13rem,1fr) minmax(0,2.3fr);gap:3.5rem;margin-top:1.8rem}aside form,aside nav{border-bottom:1px solid var(--line);padding-bottom:1.3rem}label,aside nav a{display:block;margin:.8rem 0}label{font-weight:600;font-size:.93rem}input,select,button{font:inherit;border:1px solid #99aaa1;border-radius:.24rem;padding:.54rem;background:#fff;color:var(--ink)}input,select{width:100%;margin-top:.2rem}button{cursor:pointer}.result-head,.case-meta{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.4rem}.result-head{border-bottom:1px solid var(--ink)}.result-head p,.case-meta{font-size:.85rem}.case{padding:1rem 0;border-bottom:1px solid var(--line)}.case p{margin:.5rem 0}.case-meta span{font-weight:650}.details{font-size:.91rem}.source{margin-top:2.5rem;max-width:48rem}footer{border-top:1px solid var(--line);font-size:.9rem}.story{max-width:56rem}.story footer{padding:1rem 0}.timeline{list-style:none;padding:0}.timeline li{border-top:1px solid var(--line);padding:1rem 0}.timeline h2{margin:.35rem 0}.timeline time{font-variant-numeric:tabular-nums}
 @media(max-width:700px){main{padding:1rem}.workbench{grid-template-columns:1fr;gap:1.1rem}aside form{display:grid;grid-template-columns:1fr 1fr;gap:.4rem .7rem}aside form h2,aside form label:first-of-type{grid-column:1/-1}aside label{margin:0}aside button{align-self:end}aside nav{padding:0 0 .5rem}aside nav h2{font-size:1.16rem}aside nav a{margin:.2rem 0}header,footer{padding:1rem}}
+
+/* Keep the entire case summary usable as one disclosure on touch screens. */
+.hint{color:var(--muted);font-size:.96rem}
+.case{padding:0;scroll-margin-top:1rem}
+.case summary{padding:1rem .35rem;cursor:pointer;list-style:none}
+.case summary::-webkit-details-marker{display:none}
+.case summary:focus-visible{outline:3px solid #b84918;outline-offset:-3px}
+.case summary:hover,.case details[open] summary{background:#eff4eb}
+.name{display:block;font:700 1.45rem/1.2 Georgia,serif;color:var(--accent);margin:.35rem 0}
+.case-meta span{background:#e5ede5;padding:.18rem .55rem;border-radius:1rem;color:var(--ink)}
+.case .details{display:block;margin-top:.35rem}
+.read,.more{display:inline-block;font-weight:650;color:var(--accent);margin-top:.55rem}
+.read .closed::before{content:"+ ";font-weight:bold}
+.read .opened::before{content:"− "}
+.opened,details[open] .closed{display:none}
+details[open] .opened{display:inline}
+.brief{padding:.7rem 1.15rem 1.25rem;border-left:4px solid var(--accent);background:white}
+.brief h3,.story h3{font:700 1.12rem/1.35 system-ui,sans-serif;margin:1.2rem 0 .25rem}
+.brief h3:first-child{font:700 1.45rem/1.2 Georgia,serif;margin-top:.25rem}
+.documents,.directory{padding-left:1.2rem}
+.documents li{margin:.4rem 0}
+.directory li{margin:1rem 0}
+.directory a{font-weight:650}
+.story .case-meta{margin-top:1.25rem;border-top:1px solid var(--line);padding-top:1rem}
+@media(max-width:700px){
+  .workbench{display:flex;flex-direction:column}
+  .workbench aside{display:contents}
+  .workbench aside nav{order:2;margin:1rem 0}
+  aside form{grid-template-columns:repeat(2,minmax(0,1fr))}
+  aside input,aside select{min-width:0;font-size:1rem}
+  .story h1{font-size:2.25rem;overflow-wrap:anywhere}
+  header,footer{flex-wrap:wrap}
+}

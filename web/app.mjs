@@ -1,8 +1,8 @@
-import {matches} from './model.mjs';
+import {matches, normalize} from './model.mjs';
 
 const form = document.querySelector('#search');
 const cases = [...document.querySelectorAll('[data-case]')].map(element => ({
-  element, ...element.dataset, text: element.textContent.toLocaleLowerCase('en-CA')
+  element, ...element.dataset, text: normalize([...element.querySelectorAll('.case-meta,.name,.name + span,.details,.brief h3,.brief p')].map(n => n.textContent).join(' '))
 }));
 const keys = ['q', 'stage', 'practice', 'year'];
 
@@ -26,12 +26,19 @@ function render(updateUrl) {
       if (filters[key]) url.searchParams.set(key, filters[key]);
       else url.searchParams.delete(key);
     }
+    if (cases.some(({element}) => element.id === url.hash.slice(1))) url.hash = '';
     history.replaceState(null, '', url);
   }
 }
 form.addEventListener('submit', event => { event.preventDefault(); render(true); });
 form.addEventListener('input', () => render(true));
 form.addEventListener('reset', () => requestAnimationFrame(() => render(true)));
+function reveal() {
+  const entry = cases.find(({element}) => element.id === location.hash.slice(1));
+  if (entry && !entry.element.hidden) entry.element.querySelector('details').open = true;
+}
+window.addEventListener('hashchange', reveal);
 window.addEventListener('popstate', restore);
 restore();
 form.hidden = false;
+reveal();
