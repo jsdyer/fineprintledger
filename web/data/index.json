@@ -1,5 +1,24 @@
 [
   {
+    "name": "Spring Financial Inc.",
+    "product": "Financial services",
+    "date": "2026-12-08",
+    "links": [
+      "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-warns-spring-financial-about-deceptive-marketing-concerns.html"
+    ],
+    "signature": "de7d3a066734555d20c91b62f1ef14c6bbd716e622780bf02d4f61798ff66b1d"
+  },
+  {
+    "name": "Rogers Communications Inc.",
+    "product": "Telecommunications services",
+    "date": "2026-11-27",
+    "links": [
+      "https://www.canada.ca/en/competition-bureau/news/2026/10/statement-from-the-interim-commissioner-of-competition-following-the-competition-tribunals-ruling-in-the-rogers-deceptive-marketing-case.html",
+      "https://www.canada.ca/en/competition-bureau/news/2024/12/competition-bureau-sues-rogers-for-allegedly-misleading-claims-about-unlimited-data.html"
+    ],
+    "signature": "ed0882aae5f182dd634e616fec195693551a1378551ad56ed0dcad3b3c3dd015"
+  },
+  {
     "name": "Old Navy and Gap",
     "product": "Retail",
     "date": "2026-11-18",
@@ -7,16 +26,6 @@
       "https://www.canada.ca/en/competition-bureau/news/2026/11/old-navy-and-gap-marketing-practices-investigation-to-advance-upon-court-order.html"
     ],
     "signature": "f0c4b486429b9ac132169b226e28035cec6b9e8e194fa803b718aaf0e5c21c41"
-  },
-  {
-    "name": "Rogers Communications Inc.",
-    "product": "Telecommunications services",
-    "date": "2026-10-28",
-    "links": [
-      "https://www.canada.ca/en/competition-bureau/news/2026/10/statement-from-the-interim-commissioner-of-competition-following-the-competition-tribunals-ruling-in-the-rogers-deceptive-marketing-case.html",
-      "https://www.canada.ca/en/competition-bureau/news/2024/12/competition-bureau-sues-rogers-for-allegedly-misleading-claims-about-unlimited-data.html"
-    ],
-    "signature": "c1b6fe3ecd1fd314708b14eb449435157f605deac6c6a63bbd54cde33831166b"
   },
   {
     "name": "Passport Online and Passport Express",
@@ -53,7 +62,7 @@
     "links": [
       "https://www.canada.ca/en/competition-bureau/news/2025/05/competition-bureau-sues-canadas-wonderland-for-allegedly-advertising-misleading-prices-online.html"
     ],
-    "signature": "49a0a149ec52dfb5c2ba1e047f78f83169a83bc89b7273552d9878cb429dc2e3"
+    "signature": "d7d1647e3b27a2b499a9f082e6b6afc7116fa27f24d51dc178347d3d588db677"
   },
   {
     "name": "Leon’s and The Brick",

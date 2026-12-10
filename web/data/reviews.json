@@ -1,27 +1,23 @@
 {
-  "f0c4b486429b9ac132169b226e28035cec6b9e8e194fa803b718aaf0e5c21c41": {
-    "name": "Old Navy and Gap",
+  "de7d3a066734555d20c91b62f1ef14c6bbd716e622780bf02d4f61798ff66b1d": {
+    "name": "Spring Financial Inc.",
     "stage": "Investigation",
-    "practice": "Sale and price claims",
-    "summary": "The Bureau is checking sale prices, countdown timers and stock warnings. At this stage it reported no finding of wrongdoing.",
-    "slug": "old-navy-gap",
-    "question": "Was that sale really about to end?",
-    "issue": "Imagine a jacket with a crossed-out price, a ticking clock and a warning that stock is low. Each makes a different claim. The Bureau is checking the usual selling price, whether deadlines and scarcity messages reflect actual conditions, how stores count interested shoppers and whether comparisons with earlier prices hold up.",
-    "outcome": "On November 18, 2026 the Bureau announced that the Federal Court required Old Navy and Gap to supply records and written answers. The Bureau reported no finding of wrongdoing. The jacket is an illustration. The announcement does not identify a specific item that failed these checks.",
-    "related": [
-      "amazon-list-prices",
-      "dufresne"
-    ]
+    "practice": "Financing claims",
+    "summary": "After consumer complaints, the Bureau is investigating what people understood they were signing up for when seeking a loan. It reported no finding of wrongdoing.",
+    "slug": "spring-financial",
+    "question": "Would signing up give you money right away?",
+    "issue": "The Bureau is examining allegations that some people were enrolled in credit building products without consent or led to expect immediate access to cash. It is also looking at alleged gift card offers to customers and employees for positive online reviews.",
+    "outcome": "On December 8, 2026 the Bureau reported an unannounced visit to the company’s Vancouver headquarters. It asked the company to review its marketing. The federal investigation was still open."
   },
-  "c1b6fe3ecd1fd314708b14eb449435157f605deac6c6a63bbd54cde33831166b": {
+  "ed0882aae5f182dd634e616fec195693551a1378551ad56ed0dcad3b3c3dd015": {
     "name": "Rogers Communications Inc.",
-    "stage": "Tribunal ruling",
+    "stage": "Appeal filed",
     "practice": "Service claims",
-    "summary": "The Tribunal ordered a $15 million penalty over ads for Infinite wireless plans. The dispute centred on how slowly data moved after a usage threshold.",
+    "summary": "The Tribunal ordered a $15 million penalty over ads for Infinite wireless plans. On November 27 the Bureau announced it had appealed the decision.",
     "slug": "rogers-infinite",
     "question": "What did “unlimited” mean once the fast data ran out?",
     "issue": "The dispute turned on speed. A customer could keep using data after reaching a threshold. In its December 2024 application, the Bureau alleged that speeds then fell by more than 99% and that the advertising gave a misleading impression of how much data people could use. Rogers said its plans removed overage charges and defended its advertising.",
-    "outcome": "After hearings in spring 2026, the Tribunal ordered a $15 million penalty, a corrective notice and payment of the Bureau’s legal costs. The Bureau had also asked for customer restitution. Its October 28, 2026 announcement lists no refund award. You cannot divide the penalty among subscribers to estimate a refund.",
+    "outcome": "After hearings in spring 2026, the Tribunal ordered a $15 million penalty, a corrective notice and payment of the Bureau’s legal costs. The Bureau had also asked for customer restitution. Its October 28, 2026 announcement lists no refund award. You cannot divide the penalty among subscribers to estimate a refund. The Bureau announced its appeal on November 27, 2026. The Federal Court of Appeal file is A-448-26. The case index gives no appeal result.",
     "sources": [
       [
         "Bureau application announcement · December 2024",
@@ -39,6 +35,20 @@
     "related": [
       "comwave-unlimited",
       "rogers-texts"
+    ]
+  },
+  "f0c4b486429b9ac132169b226e28035cec6b9e8e194fa803b718aaf0e5c21c41": {
+    "name": "Old Navy and Gap",
+    "stage": "Investigation",
+    "practice": "Sale and price claims",
+    "summary": "The Bureau is checking sale prices, countdown timers and stock warnings. At this stage it reported no finding of wrongdoing.",
+    "slug": "old-navy-gap",
+    "question": "Was that sale really about to end?",
+    "issue": "Imagine a jacket with a crossed-out price, a ticking clock and a warning that stock is low. Each makes a different claim. The Bureau is checking the usual selling price, whether deadlines and scarcity messages reflect actual conditions, how stores count interested shoppers and whether comparisons with earlier prices hold up.",
+    "outcome": "On November 18, 2026 the Bureau announced that the Federal Court required Old Navy and Gap to supply records and written answers. The Bureau reported no finding of wrongdoing. The jacket is an illustration. The announcement does not identify a specific item that failed these checks.",
+    "related": [
+      "amazon-list-prices",
+      "dufresne"
     ]
   },
   "ad727417ab701410381d2a4efe43feb78cae1034746352cfbf2a224b3a6ba2ab": {
@@ -81,7 +91,7 @@
     "issue": "The Bureau alleged that mandatory checkout charges made some advertised prices impossible to get. Depending on the order, those charges could include service, delivery, extended distance or small order fees. They could also eat into an advertised saving.",
     "outcome": "The Bureau asked the Tribunal to intervene over prices, discounts and fees. This entry records the application. It does not establish that the Tribunal granted the remedies."
   },
-  "49a0a149ec52dfb5c2ba1e047f78f83169a83bc89b7273552d9878cb429dc2e3": {
+  "d7d1647e3b27a2b499a9f082e6b6afc7116fa27f24d51dc178347d3d588db677": {
     "name": "Canada’s Wonderland",
     "stage": "Application filed",
     "practice": "Fees and pricing",
@@ -89,7 +99,7 @@
     "slug": "wonderland",
     "question": "How much did the park add at checkout?",
     "issue": "The Bureau described online admission orders with processing fees of $6.99, $8.99 or $9.99 depending on the number of items. Most other online purchases carried a single 99-cent charge. The issue was whether the initial advertised prices included unavoidable costs.",
-    "outcome": "The Bureau asked the Tribunal to stop the advertising and impose a penalty. These amounts describe the challenged checkout process. This application gives no final ruling or current fee schedule."
+    "outcome": "The Bureau asked the Tribunal to stop the advertising, impose a penalty and order repayment to affected online buyers. The application describes allegations. It gives no final ruling or current fee schedule."
   },
   "46e760a8aa722952fbc7a47fa0e480301f19663ba224b506c032e4b3687943e1": {
     "name": "Leon’s and The Brick",

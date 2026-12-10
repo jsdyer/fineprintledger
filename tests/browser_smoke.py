@@ -17,6 +17,11 @@ def check(browser, base):
     page=browser.new_page(viewport={'width':390,'height':844})
     page.goto(base)
     page.set_viewport_size({'width':320,'height':800})
+    search=page.locator('input[type=search]')
+    search.fill('Spring Financial')
+    assert 'no finding of wrongdoing' in page.locator('#spring-financial summary').inner_text()
+    search.fill('A-448-26')
+    assert 'Appeal filed' in page.locator('#rogers-infinite summary').inner_text()
     page.locator('input[type=search]').fill('overage')
     rogers=page.locator('#rogers-infinite')
     assert page.locator('[data-case]:visible').count()==1
