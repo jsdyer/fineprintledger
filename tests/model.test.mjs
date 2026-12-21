@@ -13,3 +13,11 @@ test('accepts unaccented names, straight apostrophes and amounts without separat
   const row = {text:normalize('Éric · Leon’s · $310,000')};
   assert.ok(matches(row,{q:"Eric Leon's 310000"}));
 });
+
+test('shared comparisons restore at most two distinct, published cases in input order', async () => {
+  const {comparisonIds} = await import('../web/model.mjs');
+  const available = new Set(['a', 'b', 'c']);
+  assert.deepEqual(comparisonIds(null, available), []);
+  assert.deepEqual(comparisonIds('wrong,c,,c,b,a', available), ['c', 'b']);
+  assert.deepEqual(comparisonIds('a,a', available), ['a']);
+});

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 225" fill="none">
+  <defs>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1d233a"/>
+    </pattern>
+    <path id="card" d="M34 46H297V91Q279 100 297 109V182H34V133Q52 124 34 115Z"/>
+  </defs>
+  <g transform="rotate(-9 170 116)">
+    <use href="#card" fill="url(#dots)" x="11" y="13"/>
+    <use href="#card" fill="#fffef5" stroke="#1d233a" stroke-width="3"/>
+    <path d="M57 46V182M274 46V182" stroke="#1d233a" stroke-dasharray="4 5" stroke-width="2"/>
+    <path fill="#eb422b" d="M67 56H264V139H67Z"/>
+    <!-- Hand-lettered offer -->
+    <g fill="#fffcea" transform="translate(78 68) skewX(-7) scale(.68 1)">
+      <path d="M38 20H24Q25 9 18 12C11 16 16 21 24 24Q40 30 38 44C35 68 -6 66 1 40H15C12 53 28 49 22 43C18 38 -1 37 1 16C3 -5 41 -6 38 20Z"/>
+      <path fill-rule="evenodd" d="M38 60L56 0H76L84 60H69L68 50H56L53 60ZM59 38H67L65 14Z"/>
+      <path d="M89 0H105V46H123V60H89ZM128 0H163V13H143V23H161V36H143V47H163V60H128Z"/>
+    </g>
+    <path stroke="#1d233a" stroke-width="3" d="M68 149H244M68 157H254M68 165H127M131 165H216"/>
+    <path stroke="#1d233a" stroke-width="6" d="M31 28L11 11M55 26L48 6M7 53L21 54"/>
+  </g>
+  <path d="M293 146L365 205" stroke="#1d233a" stroke-width="29" stroke-linecap="round"/>
+  <path d="M311 160L362 202" stroke="#eb422b" stroke-width="19" stroke-linecap="round"/>
+  <path d="M315 158L362 196" stroke="#ffb798" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="259" cy="117" r="63" stroke="#1d233a" stroke-width="5" fill="#fffcef"/>
+  <circle cx="259" cy="117" r="55" stroke="#1d233a" stroke-width="4" fill="#ffd558"/>
+  <path d="M217 114Q218 88 245 79" stroke="#fffcef" stroke-width="6" stroke-linecap="round"/>
+  <path d="M259 82V152M229 100L289 134M229 134L289 100" stroke="#1d233a" stroke-width="13"/>
+  <path d="M306 55L326 31M321 70L352 58M285 41L289 21" stroke="#eb422b" stroke-width="6"/>
+</svg>

@@ -48,6 +48,17 @@ def check(browser, base):
     count=page.locator('[data-case]').count()
     assert count==page.locator('[data-case]:visible').count()
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.locator('#spring-financial .compare').click()
+    search.fill('overage')
+    page.locator('#rogers-infinite .compare').click()
+    page.reload()
+    assert search.input_value()=='overage'
+    assert page.locator('#selections .case-meta span').all_text_contents()==['Investigation','Appeal filed']
+    page.locator('#selections summary').last.click()
+    assert 'refund' in page.locator('#selections details[open]').inner_text()
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.locator('#clear-pair').click()
+    assert 'compare=' not in page.url and 'q=overage' in page.url
     page.get_by_role('link',name='The Cineplex booking fee timeline',exact=True).click()
     assert page.locator('.timeline li').count()==5
     page.close()
